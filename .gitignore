@@ -1,0 +1,8 @@
+# Local HTTPS dev certs (do not commit)
+dev_ssl/*.pem
+
+# Web Push VAPID private key (do not commit)
+vapid_private.pem
+private_key.pem
+.env
+dev_ssl/openssl.cnf

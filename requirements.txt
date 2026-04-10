@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+jinja2
+python-multipart
+python-dotenv
+pydantic
+apscheduler
+passlib[bcrypt]
+itsdangerous
+pillow
+cryptography>=42.0.0
+pywebpush>=2.0.0
+httpx
+pytest
+firebase-admin
+reportlab
